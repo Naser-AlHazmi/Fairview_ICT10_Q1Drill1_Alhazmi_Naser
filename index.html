@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Simple Average Score Finder</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+
+        body {
+
+            background-image: linear-gradient(#323232, #00000000); background-repeat: no-repeat; background-size: cover;
+
+        }
+
+        .bck {
+
+            background-color: rgba(255, 255, 255, 0.5);
+
+            padding: 20px;
+
+            border-radius: 5px;
+
+            width: 1000px;
+
+        }
+
+        .bck2 {
+
+            background-color: rgb(0, 0, 0, 0.5);
+
+            padding: 20px;
+
+            border-radius: 5px;
+
+            text-align: center;
+
+        }
+
+    </style>
+
+</head>
+
+<body class="container mt-4"> 
+    
+    <script type="py" src="Main.py"></script>
+
+    <center>
+
+        <div class="bck"> <!-- This gives a background to the texts -->
+
+            <div class="bck2"> <!-- This gives a background to the title -->
+
+                <h1 class="bck2" style="color: white;">Simple Average Score Finder</h1> 
+
+            </div>
+
+            <form> <!-- This is a form and is placed to group the imputs and the button -->
+
+            <br><br><br>
+
+            <label for="input1" class="bck2" style="color: white;">Enter the first score:</label>
+
+            <br><br>
+
+            <input type="number" id="input1" class="form-control mb-3" placeholder="Enter a number">
+
+            <br><br>
+
+            <label for="input2" class="bck2" style="color: white;">Enter the second score:</label>
+
+            <br><br>
+
+            <input type="number" id="input2" class="form-control mb-3" placeholder="Enter a number">
+
+            <br><br>
+        
+            <button type="submit" id="btn1" class="btn btn-primary mb-3" py-click="adding_numbers">Compute</button>
+
+            <div class="bck2">
+
+                <p style="color: white;">The average score is:</p>
+                
+                <div id="output1" class="form-control mb-3" style="color: rgb(0, 0, 0);"></div>
+            
+            </div>
+
+            </form>
+
+        </div>
+
+    </center>
+
+</body>
+
+</html>
